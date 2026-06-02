@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enock Felix</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="assets/Enock-blue.png" alt="Enock" class="logo-dark">
+                    <img src="assets/Enock-white.png" alt="Enock" class="logo-light">
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                <div class="navbar-actions">
+                    <div class="language-selector">
+                        <button class="lang-btn" data-lang="pt" title="Português (Brasil)">
+                            <img src="assets/brazil.webp" alt="PT-BR">
+                        </button>
+                        <button class="lang-btn" data-lang="en" title="English (USA)">
+                            <img src="assets/eua.webp" alt="EN-US">
+                        </button>
+                        <button class="lang-btn" data-lang="es" title="Español (España)">
+                            <img src="assets/espanha.png" alt="ES">
+                        </button>
+                    </div>
+                    <button class="theme-toggle" id="themeToggle" title="Alternar tema">
+                        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="moon-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>João Victor Enock Felix</h1>
+                <p class="subtitle">Desenvolvedor Full Stack | Automatização | Apaixonado por Tecnologia</p>
+                <p class="description">Transformando ideias em código. Especializado em Ruby on Rails, Python e automação inteligente.</p>
+                <div class="cta-buttons">
+                    <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                    <a href="#contato" class="btn btn-secondary">Entre em Contato</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/eu.jpeg" alt="João Victor Enock Felix" class="profile-photo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <div class="about-content">
+                <p>Sou um desenvolvedor apaixonado por criar soluções inovadoras e eficientes. Com experiência em desenvolvimento full stack, automação de processos e liderança técnica, trabalho constantemente para melhorar minhas habilidades e entregar projetos de qualidade.</p>
+                <p>Atualmente trabalho como Técnico Judiciário no TRF1 em Brasília, onde desenvolvo ferramentas de automação e análise de documentos jurídicos. Também sou líder e desenvolvedor na Igreja Ministério Promessa nas Nações.</p>
+                <div class="highlights">
+                    <div class="highlight-item">
+                        <h3>10+</h3>
+                        <p>Soluções Criadas</p>
+                    </div>
+                    <div class="highlight-item">
+                        <h3>6</h3>
+                        <p>Projetos Concluídos</p>
+                    </div>
+                    <div class="highlight-item">
+                        <h3>100%</h3>
+                        <p>Dedicação</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="projects">
+        <div class="container">
+            <h2>Projetos Destacados</h2>
+            <div class="projects-grid">
+                <!-- Projeto 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Igreja Ministério Promessa</h3>
+                        <p>Website completo da Igreja com gerenciamento de eventos, ministérios e integração com WhatsApp.</p>
+                        <div class="project-tags">
+                            <span>Ruby on Rails</span>
+                            <span>Devise</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>PJE_AI_Processor</h3>
+                        <p>Suite de ferramentas para automação de processos jurídicos e análise de documentos com IA.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Google Gemini API</span>
+                            <span>Power Automate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>The Root Room</h3>
+                        <p>Biblioteca de livros com tema literary mystery, integração com Bootstrap e Kaminari.</p>
+                        <div class="project-tags">
+                            <span>Ruby on Rails</span>
+                            <span>Bootstrap</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Lead Intelligence API</h3>
+                        <p>API robusta para segmentação e qualificação inteligente de leads desenvolvida com .NET.</p>
+                        <div class="project-tags">
+                            <span>.NET 10</span>
+                            <span>C#</span>
+                            <span>WebAPI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 5 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Sistema de Automação RPA</h3>
+                        <p>Fluxos automatizados de ponta a ponta para otimização de processos operacionais e auditoria.</p>
+                        <div class="project-tags">
+                            <span>UiPath</span>
+                            <span>Python</span>
+                            <span>n8n</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 6 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Plataforma Comunitária</h3>
+                        <p>Ferramentas de gestão e captação técnica para projetos de impacto e treinamento social.</p>
+                        <div class="project-tags">
+                            <span>Docker</span>
+                            <span>Tailwind CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Ruby on Rails</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C#/.NET</span>
+                        <span class="skill-tag">Sinatra</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Stimulus</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Ferramentas</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Power Automate</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Especializações</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Automação</span>
+                        <span class="skill-tag">IA/ML</span>
+                        <span class="skill-tag">TDD</span>
+                        <span class="skill-tag">Code Review</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p class="contact-subtitle">Vamos conversar sobre seu próximo projeto!</p>
+            
+            <div class="social-links">
+                <a href="https://github.com/Enockjoao" class="social-btn" title="GitHub" target="_blank">
+                    <i class="bi bi-github"></i> GitHub
+                </a>
+                <a href="https://wa.me/5561998792537" class="social-btn" title="WhatsApp" target="_blank">
+                    <i class="bi bi-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://www.linkedin.com/in/joao-victor-enock/" class="social-btn" title="LinkedIn" target="_blank">
+                    <i class="bi bi-linkedin"></i> LinkedIn
+                </a>
+                <a href="https://www.instagram.com/joaovictorenock/?igsh=ODF4b2h1cjlxNGI1&utm_source=qr" class="social-btn" title="Instagram" target="_blank">
+                    <i class="bi bi-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 João Victor Enock Felix. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
