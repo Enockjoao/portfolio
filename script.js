@@ -1,4 +1,4 @@
-// ==================== INTERNACIONALIZAÇÃO (i18n) ====================
+
 const translations = {
     pt: {
         nav: {
@@ -155,21 +155,18 @@ const translations = {
     }
 };
 
-// ==================== THEME (Dark/Light) ====================
+
 document.addEventListener('DOMContentLoaded', () => {
     const themeToggle = document.getElementById('themeToggle');
     const html = document.documentElement;
 
-    // Verificar preferência salva ou sistema
     const savedTheme = localStorage.getItem('theme');
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
     const initialTheme = savedTheme || (prefersDark ? 'dark' : 'light');
 
-    // Definir tema inicial
     html.setAttribute('data-theme', initialTheme);
     console.log('Tema inicial:', initialTheme);
 
-    // Toggle tema ao clicar
     if (themeToggle) {
         themeToggle.addEventListener('click', (e) => {
             e.preventDefault();
@@ -188,7 +185,6 @@ document.addEventListener('DOMContentLoaded', () => {
         console.error('Botão de tema não encontrado!');
     }
 
-    // Menu Hamburger
     const hamburger = document.getElementById('hamburger');
     const navLinks = document.querySelector('.nav-links');
 
@@ -196,21 +192,18 @@ document.addEventListener('DOMContentLoaded', () => {
         navLinks.classList.toggle('active');
     });
 
-    // Fechar menu ao clicar em um link
     document.querySelectorAll('.nav-links a').forEach(link => {
         link.addEventListener('click', () => {
             navLinks.classList.remove('active');
         });
     });
 
-    // Fechar menu ao clicar fora
     document.addEventListener('click', (e) => {
         if (!e.target.closest('.navbar')) {
             navLinks.classList.remove('active');
         }
     });
 
-    // Smooth scroll para âncoras
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {
             const href = this.getAttribute('href');
@@ -227,7 +220,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Animação ao scroll - fade in elementos
     const observerOptions = {
         threshold: 0.1,
         rootMargin: '0px 0px -100px 0px'
@@ -243,7 +235,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, observerOptions);
 
-    // Observar cards de projetos
     document.querySelectorAll('.project-card').forEach(card => {
         card.style.opacity = '0';
         card.style.transform = 'translateY(20px)';
@@ -251,7 +242,6 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.observe(card);
     });
 
-    // Observar cards de skills
     document.querySelectorAll('.skill-category').forEach(skill => {
         skill.style.opacity = '0';
         skill.style.transform = 'translateY(20px)';
@@ -259,7 +249,6 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.observe(skill);
     });
 
-    // Observar highlight items
     document.querySelectorAll('.highlight-item').forEach(item => {
         item.style.opacity = '0';
         item.style.transform = 'translateY(20px)';
@@ -267,7 +256,6 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.observe(item);
     });
 
-    // Efeito de navbar ao scroll
     const navbar = document.querySelector('.navbar');
     let lastScroll = 0;
 
@@ -283,7 +271,6 @@ document.addEventListener('DOMContentLoaded', () => {
         lastScroll = currentScroll;
     });
 
-    // Contador de números (para a seção de destaque)
     const countUpAnimation = (element, target) => {
         let current = 0;
         const increment = target / 20;
@@ -299,7 +286,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 50);
     };
 
-    // Animar números ao chegar na seção about
     const aboutSection = document.querySelector('.about');
     let animated = false;
 
@@ -318,7 +304,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     aboutObserver.observe(aboutSection);
 
-    // Adicionar classe ativa ao link de navegação baseado no scroll
     window.addEventListener('scroll', () => {
         const sections = document.querySelectorAll('section');
         const navItems = document.querySelectorAll('.nav-links a');
@@ -338,21 +323,17 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // ==================== LANGUAGE SELECTOR ====================
     const savedLang = localStorage.getItem('language') || 'pt';
     let currentLang = savedLang;
 
-    // Aplicar idioma ao carregar
     changeLanguage(currentLang);
 
-    // Event listeners para botões de idioma
     document.querySelectorAll('.lang-btn').forEach(btn => {
         if (btn.dataset.lang === currentLang) {
             btn.classList.add('active');
         }
         btn.addEventListener('click', () => {
             changeLanguage(btn.dataset.lang);
-            // Atualizar botão ativo
             document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
         });
@@ -364,31 +345,26 @@ document.addEventListener('DOMContentLoaded', () => {
         
         const t = translations[lang];
         
-        // Navbar
         document.querySelectorAll('.nav-links a').forEach((link, i) => {
             const keys = ['inicio', 'sobre', 'projetos', 'skills', 'contato'];
             link.textContent = t.nav[keys[i]];
         });
 
-        // Hero
         document.querySelector('.hero-content h1').textContent = t.hero.name;
         document.querySelector('.hero-content .subtitle').textContent = t.hero.subtitle;
         document.querySelector('.hero-content .description').textContent = t.hero.description;
         document.querySelectorAll('.cta-buttons a')[0].textContent = t.hero.viewProjects;
         document.querySelectorAll('.cta-buttons a')[1].textContent = t.hero.contact;
 
-        // About
         document.querySelector('#sobre h2').textContent = t.about.title;
         document.querySelectorAll('.about-content p')[0].textContent = t.about.text1;
         document.querySelectorAll('.about-content p')[1].textContent = t.about.text2;
         
-        // Highlights
         document.querySelectorAll('.highlight-item').forEach((item, i) => {
             const labels = ['experience', 'projects', 'dedication'];
             item.querySelector('p').textContent = t.about[labels[i]];
         });
 
-        // Projects
         document.querySelector('#projetos h2').textContent = t.projects.title;
         document.querySelectorAll('.project-info h3')[0].textContent = t.projects.p1Title;
         document.querySelectorAll('.project-info p')[0].textContent = t.projects.p1Desc;
@@ -397,22 +373,18 @@ document.addEventListener('DOMContentLoaded', () => {
         document.querySelectorAll('.project-info h3')[2].textContent = t.projects.p3Title;
         document.querySelectorAll('.project-info p')[2].textContent = t.projects.p3Desc;
 
-        // Skills
         document.querySelector('#skills h2').textContent = t.skills.title;
         document.querySelectorAll('.skill-category h3').forEach((title, i) => {
             const skillTitles = ['backend', 'frontend', 'tools', 'specializations'];
             title.textContent = t.skills[skillTitles[i]];
         });
 
-        // Contact
         document.querySelector('#contato h2').textContent = t.contact.title;
         document.querySelector('.contact-subtitle').textContent = t.contact.subtitle;
 
-        // Footer
         document.querySelector('.footer p').innerHTML = `&copy; <span id="copyright-year">${new Date().getFullYear()}</span> Developer Enock. ${t.footer}`;
     }
 
-    // Parallax effect (leve)
     window.addEventListener('scroll', () => {
         const scrollPos = window.pageYOffset;
         const heroImage = document.querySelector('.hero-image');
